@@ -228,4 +228,14 @@
     height: 240px;
     object-fit: cover;
   }
+  
+  .section-header {
+    text-align: center;
+  }
+
+  .value-card-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
 }
