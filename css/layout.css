@@ -1,5 +1,5 @@
 /* 1920px - 공통 CSS */
-.container{
+.container {
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
@@ -9,37 +9,36 @@
 
 /* === 공통 타이틀 + 여백 === */
 .section-header {
-    display: flex;
-    flex-direction: column;
-    gap: 0.875rem;
-    position: static;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  position: static;
 }
 
 .header-top {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
 }
 
 .header-top span {
-    font-weight: 500;
-    color: #5642F1;
+  font-weight: 500;
+  color: #5642f1;
 }
 
 .header-top .section-title {
-    font-size: calc(var(--default-FZ)*2);
-    font-weight: 700;
-    color: #27262F;
-    line-height: var(--small-LH);
+  font-size: calc(var(--default-FZ) * 2);
+  font-weight: 700;
+  color: #27262f;
+  line-height: var(--small-LH);
 }
 
 .header-bottom {
-    font-size: var(--default-FZ);
-    font-weight: 400;
-    margin-bottom: 52px;
-    color: #27262F;
+  font-size: var(--default-FZ);
+  font-weight: 400;
+  margin-bottom: 54px;
+  color: #27262f;
 }
-
 
 /* 햄버거 메뉴 */
 #mobile-nav {
@@ -54,16 +53,15 @@
   display: flex;
   flex-direction: column;
   /* padding: 24px; */
-  
+
   transform: translateX(100%);
   transition: transform 0.3s ease;
 
   z-index: 1001;
-
 }
 
 #mobile-nav header {
-  padding: 0 0.875rem; 
+  padding: 0 0.875rem;
 }
 
 /* 메뉴 open */
@@ -95,7 +93,7 @@ body.menu_active {
 }
 
 #mobile-nav nav a {
-  font-size: calc(var(--default-FZ)*1.25);
+  font-size: calc(var(--default-FZ) * 1.25);
   font-weight: 600;
   color: #222;
   text-decoration: none;
@@ -114,7 +112,7 @@ body.menu_active {
 
   background: var(--Blur, rgba(210, 210, 215, 0.45));
   backdrop-filter: blur(3px);
-  
+
   display: flex;
   flex-direction: column;
   padding: 24px;
@@ -133,12 +131,10 @@ body.menu_active .menu-overlay {
   visibility: visible;
 }
 
-
 /* hover 효과 */
 #mobile-nav nav a:hover {
-  color: #6C5CE7; /* 포인트 컬러 */
+  color: #6c5ce7; /* 포인트 컬러 */
 }
-
 
 #mobile-nav nav {
   flex: 1;
@@ -196,29 +192,29 @@ header .mobile > img {
 }
 
 /* 좌우 동일폭 */
-.topbar-slot{
+.topbar-slot {
   /* flex: 0 0 72px; */
   display: flex;
   align-items: center;
 }
 
-.topbar-logo{
+.topbar-logo {
   text-decoration: none;
   color: inherit;
 }
 
-.logo-mark{
+.logo-mark {
   width: 40px;
   height: 40px;
   display: flex;
   justify-content: center;
   align-items: center;
   /* font-size: 22px; */
-  font-size: calc(var(--default-FZ)*1.375);
+  font-size: calc(var(--default-FZ) * 1.375);
 }
 
 /* ====== Center Nav ====== */
-.pc-nav{
+.pc-nav {
   flex: 1;
   display: flex;
   justify-content: center;
@@ -234,7 +230,7 @@ ul.nav {
   padding: 0; */
 }
 
-.nav-link{
+.nav-link {
   position: relative;
   display: flex;
   align-items: center;
@@ -243,171 +239,166 @@ ul.nav {
 
   /* aspect-ratio: 1 / 1; */
   /* font-size: 18px; */
-  font-size: calc(var(--default-FZ)*1.125);
+  font-size: calc(var(--default-FZ) * 1.125);
   font-weight: 700;
   line-height: 1;
-  color: #27262F;
+  color: #27262f;
 
   /* 부드러운 컬러 전환 */
   transition: color 0.25s ease;
 }
 
-.nav-link.is-active{
-  color: #6C5AF4;
+.nav-link.is-active {
+  color: #6c5af4;
 }
 
-.nav-dot{
-  display: inline-block;   /* 추가 ⭐ 핵심 */
+.nav-dot {
+  display: inline-block; /* 추가 ⭐ 핵심 */
   width: 6px;
   height: 6px;
   flex: 0 0 6px;
-  background-color: #6C5AF4;
-  
+  background-color: #6c5af4;
+
   border-radius: 50%;
 
   opacity: 0;
   transition: opacity 0.25s ease;
 }
 
-.nav-link.is-active .nav-dot{
+.nav-link.is-active .nav-dot {
   opacity: 1;
 }
 
-
 /* === Learning to See 섹션 === */
 .learining {
-    display: flex;
-    align-items: flex-start;
-    width: 100%;
-    min-height: 1060px;
-    background-color: #fff;
-    position: relative;
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 1060px;
+  background-color: #fff;
+  position: relative;
 }
 
-.sketch-wrap{
-    display: flex;
-    align-items: flex-start;
-    gap: 24px;
+.sketch-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
 }
 
-.sketch-card{
-    overflow: hidden;
-    border-radius: 4px;
+.sketch-card {
+  overflow: hidden;
+  border-radius: 4px;
 }
 
-.sketch-card img{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
+.sketch-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
-.sketch-card.large{
-    width: 330px;
-    height: 380px;
+.sketch-card.large {
+  width: 330px;
+  height: 380px;
 }
 
-.sketch-stack{
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+.sketch-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-.sketch-card.small{
-    width: 330px;
-    height: 180px;
+.sketch-card.small {
+  width: 330px;
+  height: 180px;
 }
 
 .text-wrap {
-    max-width: 900px;
-    padding-top: 62px;
-    margin: 0 auto;
-    text-align: center;
+  max-width: 900px;
+  padding-top: 62px;
+  margin: 0 auto;
+  text-align: center;
 }
 
-.text-wrap p{
-    font-size: 20px;
-    line-height: 1.6;
-    font-weight: 400;
-    color: #211;
-    margin-bottom: 18px;
+.text-wrap p {
+  font-size: 20px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #211;
+  margin-bottom: 18px;
 }
 
-.text-wrap .strong{
-    margin-top: 28px;
-    font-weight: 700;
+.text-wrap .strong {
+  margin-top: 28px;
+  font-weight: 700;
 }
 
-.text-wrap p:last-child{
-    margin-bottom: 0;
+.text-wrap p:last-child {
+  margin-bottom: 0;
 }
-
-
 
 /* === Seeing in Context 섹션 === */
 .seeing {
-    display: flex;
-    align-items: flex-start;
-    width: 100%;
-    min-height: 1200px;
-    background-color: #FBFAFF;
-    position: relative;
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 1200px;
+  background-color: #fbfaff;
+  position: relative;
 }
 
 .photo-row-top {
-    background-color: #fff;
-    padding: 49px 24px 24px 20px;
-    box-shadow: 0 0 12px #E8E6FF;
-    border-radius: 0 12px 12px 0;
-    margin-bottom: 90px;
-    position: relative;
+  background-color: #fff;
+  padding: 49px 24px 24px 20px;
+  box-shadow: 0 0 12px #e8e6ff;
+  border-radius: 0 12px 12px 0;
+  margin-bottom: 90px;
+  position: relative;
 }
 
 .photo-card-wrap {
-    display: flex;
-    gap: 30px;
-    background-color: #fff;
-    justify-content: flex-end;
+  display: flex;
+  gap: 30px;
+  background-color: #fff;
+  justify-content: flex-end;
 }
 
-
-
 .photo-card {
-    margin-top: 10px;
+  margin-top: 10px;
 }
 
 .photo-row-top span {
-    position: absolute;
-    right: 24px;
-    top: 10px;
+  position: absolute;
+  right: 24px;
+  top: 10px;
 
-    padding: 5px 20px;
-    border-radius: 8px;
+  padding: 5px 20px;
+  border-radius: 8px;
 
-    background: #8B6BFF;
-    color: #fff;
+  background: #8b6bff;
+  color: #fff;
 
-    font-weight: 500;
+  font-weight: 500;
 }
 
-.photo-card img{
-    width: 280px;
-    height: 320px;
-    object-fit: cover;
+.photo-card img {
+  width: 280px;
+  height: 320px;
+  object-fit: cover;
 
-    border-radius: 12px;
-    display: block;
+  border-radius: 12px;
+  display: block;
 }
 
 .photo-row-bottom {
-    display: flex;
-    gap: 30px;
-    background-color: #fff;
-    justify-content: flex-start;
-    padding: 49px 24px 24px 20px;
-    box-shadow: 0 0 12px #E8E6FF;
-    border-radius: 12px 0 0 12px;
-    position: relative;
+  display: flex;
+  gap: 30px;
+  background-color: #fff;
+  justify-content: flex-start;
+  padding: 49px 24px 24px 20px;
+  box-shadow: 0 0 12px #e8e6ff;
+  border-radius: 12px 0 0 12px;
+  position: relative;
 }
 
 .photo-row-bottom span {
@@ -418,26 +409,104 @@ ul.nav {
   padding: 5px 20px;
   border-radius: 8px;
 
-  background: #8B6BFF;
+  background: #8b6bff;
   color: #fff;
 }
 
-
-
-
 /* === Refining Judgement 섹션 === */
 .refining {
-    display: flex;
-    align-items: flex-start;
-    width: 100%;
-    min-height: 1000px;
-    background-color: #fff;
-    position: relative;
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 1000px;
+  background-color: #fff;
+  position: relative;
+}
+
+.experience-projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  padding: 20px 0;
+  background-color: #f6f5fc;
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+.experience-item {
+  padding: 4px 40px;
+}
+
+/* 가운데 구분선 */
+.experience-item + .experience-item {
+  border-left: 1px solid #e8e6f0;
+}
+
+/* 프로젝트 제목 */
+.experience-item h3 {
+  position: relative;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #22222e;
+  margin: 0;
+}
+
+/* 제목 앞 보라색 막대 */
+.experience-item h3::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -17px;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 20px;
+  background-color: #6545e8;
+  border-radius: 5px;
+}
+
+/* 프로젝트 기간 */
+.experience-date {
+  font-size: 16px;
+  font-weight: 400;
+  color: #888;
+  margin: 10px 0 0;
+}
+
+/* 프로젝트 설명 */
+.experience-desc {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #44444e;
+  margin: 26px 0 0;
+}
+
+/* 서브타이틀 : 디자인 기준 */
+.experience-subtitle {
+  margin-top: 120px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #22222e;
+}
+
+.experience-subtitle::before {
+  content: "";
+  display: block;
+  flex-shrink: 0;
+  width: 4px;
+  height: 20px;
+  background-color: #6545e8;
+  border-radius: 5px;
 }
 
 .value-card-wrap {
   max-width: 1200px;
-  margin: 120px auto 0;
+  margin: 54px auto 0;
 
   display: flex;
   justify-content: space-between;
@@ -445,18 +514,17 @@ ul.nav {
 }
 
 .value-card {
-  width: 316px;
+  width: 480px;
   min-height: 342px;
   padding: 16px 16px 20px;
 
   background: #fff;
   border-radius: 20px;
 
-  box-shadow: 0 0 8px #EFEDF5;
+  box-shadow: 0 0 8px #efedf5;
 
   box-sizing: border-box;
 }
-
 
 /* 이미지 */
 .value-img {
@@ -474,7 +542,6 @@ ul.nav {
   display: block;
 }
 
-
 /* 숫자 */
 .all-title-wrap {
   margin-top: 16px;
@@ -491,7 +558,6 @@ ul.nav {
   color: #554eff;
 }
 
-
 /* 제목 */
 .value-title {
   font-size: 20px;
@@ -499,7 +565,6 @@ ul.nav {
   font-weight: 700;
   color: #20213d;
 }
-
 
 /* 설명 */
 .value-desc {
@@ -511,22 +576,19 @@ ul.nav {
   color: #222;
 }
 
-
-
-
 /* === Credentials 섹션 === */
 .Credentials {
-    width: 100%;
-    min-height: 560px;
-    background-color: #FBFAFF;
-    text-align: center;
-    position: relative;
+  width: 100%;
+  min-height: 560px;
+  background-color: #fbfaff;
+  text-align: center;
+  position: relative;
 }
 
 .Credentials h2 {
   font-weight: 700;
-  color: #5642F1;
-  font-size: calc(var(--default-FZ)*1.5);
+  color: #5642f1;
+  font-size: calc(var(--default-FZ) * 1.5);
 }
 
 .card-box-wrap {
@@ -538,7 +600,7 @@ ul.nav {
   gap: 2.5rem;
 }
 
-.card-box { 
+.card-box {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -550,7 +612,7 @@ ul.nav {
 
   aspect-ratio: 200 / 204;
   background-color: #fff;
-  border: 1px solid #5642F1;
+  border: 1px solid #5642f1;
   border-radius: 20px;
 }
 
@@ -560,44 +622,42 @@ ul.nav {
 }
 
 .card-box span {
-  font-size: calc(var(--default-FZ)*1.25);
+  font-size: calc(var(--default-FZ) * 1.25);
   font-weight: 500;
 }
 
-
-.img-wrap{
-    position: relative;
-    width: 64px;
-    height: 64px;
+.img-wrap {
+  position: relative;
+  width: 64px;
+  height: 64px;
 }
 
-.img-wrap img{
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    transition: 0.3s;
+.img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: 0.3s;
 }
 
-.color-img{
-    position: absolute;
-    top: 0;
-    left: 0;
-    opacity: 0;
+.color-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
 }
 
-.card-box:hover .gray-img{
-    opacity: 0;
-    cursor: pointer;
+.card-box:hover .gray-img {
+  opacity: 0;
+  cursor: pointer;
 }
 
-.card-box:hover .color-img{
-    opacity: 1;
-    cursor: pointer;
+.card-box:hover .color-img {
+  opacity: 1;
+  cursor: pointer;
 }
 
-.card-box span{
-    font-size: 18px;
-    font-weight: 500;
-    color: #27262F;
+.card-box span {
+  font-size: 18px;
+  font-weight: 500;
+  color: #27262f;
 }
-
